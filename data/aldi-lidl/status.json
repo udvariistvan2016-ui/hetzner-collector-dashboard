@@ -2,14 +2,14 @@
   "schema_version": 1,
   "id": "aldi-lidl",
   "name": "Aldi vs Lidl",
-  "updated_at": "2026-12-03T19:10:03Z",
+  "updated_at": "2026-12-03T21:10:03Z",
   "health": "ok",
   "service": {
     "kind": "cron",
     "name": "arfigyelo",
     "state": "unknown"
   },
-  "last_ok_at": "2026-12-03T07:32:16Z",
+  "last_ok_at": "2026-12-03T19:32:17Z",
   "last_error": null,
   "ok_last_24h": 1.0,
   "activity": {
@@ -31,7 +31,7 @@
     "chains": 2,
     "observed_on": "2026-12-02",
     "n_products": 1395,
-    "n_obs": 10798,
+    "n_obs": 10822,
     "last_ingest_status": "success"
   }
 }

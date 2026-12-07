@@ -2,35 +2,35 @@
   "schema_version": 1,
   "id": "weather",
   "name": "Időjárás",
-  "updated_at": "2026-12-07T09:20:12Z",
+  "updated_at": "2026-12-07T19:01:43Z",
   "health": "ok",
   "service": {
     "kind": "cron",
     "name": "weathercollect",
     "state": "unknown"
   },
-  "last_ok_at": "2026-12-07T09:20:10Z",
+  "last_ok_at": "2026-12-07T19:01:41Z",
   "last_error": null,
   "ok_last_24h": 1.0,
   "activity": {
     "kind": "run",
     "ok_24h": 4,
     "fail_24h": 0,
-    "ok_ever": 305,
+    "ok_ever": 306,
     "fail_ever": 6
   },
   "disk": {
-    "project_mb": 4597.4,
-    "sqlite_mb": 250.5,
-    "raw_mb": 4346.7,
-    "data_mb": 4597.4,
-    "total_mb": 4650.6
+    "project_mb": 4604.5,
+    "sqlite_mb": 251.6,
+    "raw_mb": 4352.7,
+    "data_mb": 4604.5,
+    "total_mb": 4657.6
   },
   "notes": {
     "n_locations": 15,
-    "forecast_n": 556617,
+    "forecast_n": 559397,
     "obs_n": 105715,
-    "last_forecast": "2026-12-07T07:01:41Z",
+    "last_forecast": "2026-12-07T19:01:41Z",
     "last_obs": "2026-12-07T09:20:10Z",
     "last_forecast_status": "ok",
     "last_obs_status": "ok"

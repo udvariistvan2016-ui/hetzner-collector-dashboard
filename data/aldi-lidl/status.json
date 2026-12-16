@@ -2,14 +2,14 @@
   "schema_version": 1,
   "id": "aldi-lidl",
   "name": "Aldi vs Lidl",
-  "updated_at": "2026-12-16T07:10:03Z",
+  "updated_at": "2026-12-16T09:10:04Z",
   "health": "ok",
   "service": {
     "kind": "cron",
     "name": "arfigyelo",
     "state": "unknown"
   },
-  "last_ok_at": "2026-12-15T19:32:13Z",
+  "last_ok_at": "2026-12-16T07:34:32Z",
   "last_error": null,
   "ok_last_24h": 1.0,
   "activity": {
@@ -30,8 +30,8 @@
     "source": "GVH Árfigyelő",
     "chains": 2,
     "observed_on": "2026-12-15",
-    "n_products": 1403,
-    "n_obs": 10730,
+    "n_products": 1406,
+    "n_obs": 10739,
     "last_ingest_status": "success"
   }
 }

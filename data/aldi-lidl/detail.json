@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "id": "aldi-lidl",
-  "updated_at": "2026-12-18T07:10:04Z",
+  "updated_at": "2026-12-18T09:10:04Z",
   "counts": {
     "products": 1407,
-    "observations": 747896,
+    "observations": 747988,
     "obs_last_day": 5420,
     "shops": 1835,
     "categories": 212,
@@ -16,6 +16,14 @@
     "hol": "két beállított bolt"
   },
   "runs": [
+    {
+      "started_at": "2026-12-18T07:20:05Z",
+      "finished_at": "2026-12-18T07:31:50Z",
+      "status": "success",
+      "observed_on": "2026-12-09",
+      "duration_s": 705,
+      "error": null
+    },
     {
       "started_at": "2026-12-17T19:20:04Z",
       "finished_at": "2026-12-17T19:32:12Z",
@@ -195,14 +203,6 @@
     {
       "started_at": "2026-12-06T19:20:04Z",
       "finished_at": "2026-12-06T19:32:11Z",
-      "status": "success",
-      "observed_on": "2026-12-05",
-      "duration_s": 727,
-      "error": null
-    },
-    {
-      "started_at": "2026-12-06T07:20:04Z",
-      "finished_at": "2026-12-06T07:32:11Z",
       "status": "success",
       "observed_on": "2026-12-05",
       "duration_s": 727,

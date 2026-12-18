@@ -2,34 +2,34 @@
   "schema_version": 1,
   "id": "bubi",
   "name": "MOL Bubi",
-  "updated_at": "2026-12-18T17:09:12Z",
+  "updated_at": "2026-12-18T19:09:12Z",
   "health": "ok",
   "service": {
     "kind": "systemd",
     "name": "bubi-collector",
     "state": "active"
   },
-  "last_ok_at": "2026-12-18T17:09:08Z",
+  "last_ok_at": "2026-12-18T19:09:08Z",
   "last_error": null,
   "ok_last_24h": 1.0,
   "activity": {
     "kind": "poll",
     "ok_24h": 1441,
     "fail_24h": 0,
-    "ok_ever": 163590,
+    "ok_ever": 163710,
     "fail_ever": 478
   },
   "disk": {
-    "project_mb": 10651.1,
-    "sqlite_mb": 9123.3,
-    "raw_mb": 1527.8,
-    "data_mb": 10651.1,
-    "total_mb": 10651.3
+    "project_mb": 10658.0,
+    "sqlite_mb": 9129.5,
+    "raw_mb": 1528.5,
+    "data_mb": 10658.0,
+    "total_mb": 10658.2
   },
   "notes": {
     "n_stations": 852,
-    "n_vehicles": 20,
-    "last_station_at": "2026-12-18T17:08:08Z",
-    "last_vehicle_at": "2026-12-18T17:09:08Z"
+    "n_vehicles": 22,
+    "last_station_at": "2026-12-18T19:08:08Z",
+    "last_vehicle_at": "2026-12-18T19:09:08Z"
   }
 }

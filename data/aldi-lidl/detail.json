@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "id": "aldi-lidl",
-  "updated_at": "2026-12-20T19:10:02Z",
+  "updated_at": "2026-12-20T21:10:03Z",
   "counts": {
     "products": 1408,
-    "observations": 764675,
-    "obs_last_day": 4721,
+    "observations": 769396,
+    "obs_last_day": 9442,
     "shops": 1835,
     "categories": 212,
     "horizon": "napi kétszer"
@@ -16,6 +16,14 @@
     "hol": "két beállított bolt"
   },
   "runs": [
+    {
+      "started_at": "2026-12-20T19:20:05Z",
+      "finished_at": "2026-12-20T19:32:02Z",
+      "status": "success",
+      "observed_on": "2026-12-19",
+      "duration_s": 717,
+      "error": null
+    },
     {
       "started_at": "2026-12-20T07:20:04Z",
       "finished_at": "2026-12-20T07:32:01Z",
@@ -198,14 +206,6 @@
       "status": "success",
       "observed_on": "2026-12-08",
       "duration_s": 730,
-      "error": null
-    },
-    {
-      "started_at": "2026-12-08T19:20:04Z",
-      "finished_at": "2026-12-08T19:32:15Z",
-      "status": "success",
-      "observed_on": "2026-12-07",
-      "duration_s": 731,
       "error": null
     }
   ]

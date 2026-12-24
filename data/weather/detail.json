@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "id": "weather",
-  "updated_at": "2026-12-23T19:01:56Z",
+  "updated_at": "2026-12-24T07:01:53Z",
   "timezone": "Europe/Budapest",
   "counts": {
-    "forecast_n": 645761,
+    "forecast_n": 648425,
     "obs_n": 110707,
     "daily_n": 4628,
     "n_locations": 15
@@ -14,9 +14,9 @@
       "id": "budaors",
       "name": "Budaörs",
       "kind": "interest",
-      "last_forecast": "2026-12-23T19:00:13Z",
+      "last_forecast": "2026-12-24T07:00:15Z",
       "last_obs": null,
-      "forecast_rows": 37342,
+      "forecast_rows": 37504,
       "obs_rows": 0,
       "last_error": null
     },
@@ -24,9 +24,9 @@
       "id": "balatonalmadi",
       "name": "Balatonalmádi",
       "kind": "interest",
-      "last_forecast": "2026-12-23T19:00:22Z",
+      "last_forecast": "2026-12-24T07:00:24Z",
       "last_obs": null,
-      "forecast_rows": 43263,
+      "forecast_rows": 43443,
       "obs_rows": 0,
       "last_error": null
     },
@@ -34,9 +34,9 @@
       "id": "kenese",
       "name": "Balatonkenese",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:11Z",
+      "last_forecast": "2026-12-24T07:01:13Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43876,
+      "forecast_rows": 44056,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -44,9 +44,9 @@
       "id": "lagymanyos",
       "name": "Budapest Lágymányos",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:00:28Z",
+      "last_forecast": "2026-12-24T07:00:31Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43075,
+      "forecast_rows": 43253,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -54,9 +54,9 @@
       "id": "budapest",
       "name": "Budapest Újpest",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:00:41Z",
+      "last_forecast": "2026-12-24T07:00:44Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43358,
+      "forecast_rows": 43536,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -64,9 +64,9 @@
       "id": "debrecen",
       "name": "Debrecen repülőtér",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:37Z",
+      "last_forecast": "2026-12-24T07:01:37Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43325,
+      "forecast_rows": 43503,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -74,9 +74,9 @@
       "id": "gyor",
       "name": "Győr Egyetem",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:51Z",
+      "last_forecast": "2026-12-24T07:01:49Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43810,
+      "forecast_rows": 43990,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -84,9 +84,9 @@
       "id": "miskolc",
       "name": "Miskolc Diósgyőr",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:31Z",
+      "last_forecast": "2026-12-24T07:01:31Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43279,
+      "forecast_rows": 43457,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -94,9 +94,9 @@
       "id": "napkor",
       "name": "Napkor",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:00:57Z",
+      "last_forecast": "2026-12-24T07:00:58Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43363,
+      "forecast_rows": 43541,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -104,9 +104,9 @@
       "id": "nyiregyhaza",
       "name": "Nyíregyháza repülőtér",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:00:49Z",
+      "last_forecast": "2026-12-24T07:00:51Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43345,
+      "forecast_rows": 43523,
       "obs_rows": 8467,
       "last_error": null
     },
@@ -114,9 +114,9 @@
       "id": "pecs",
       "name": "Pécs Egyetem",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:43Z",
+      "last_forecast": "2026-12-24T07:01:43Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43351,
+      "forecast_rows": 43529,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -124,9 +124,9 @@
       "id": "siofok",
       "name": "Siófok",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:19Z",
+      "last_forecast": "2026-12-24T07:01:19Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43876,
+      "forecast_rows": 44056,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -134,9 +134,9 @@
       "id": "szeged",
       "name": "Szeged belterület",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:25Z",
+      "last_forecast": "2026-12-24T07:01:25Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43382,
+      "forecast_rows": 43560,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -144,9 +144,9 @@
       "id": "szabadja",
       "name": "Szentkirályszabadja repülőtér",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:01:05Z",
+      "last_forecast": "2026-12-24T07:01:07Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43869,
+      "forecast_rows": 44049,
       "obs_rows": 8520,
       "last_error": null
     },
@@ -154,9 +154,9 @@
       "id": "erd_ofalu",
       "name": "Érd Ófalu",
       "kind": "station",
-      "last_forecast": "2026-12-23T19:00:35Z",
+      "last_forecast": "2026-12-24T07:00:37Z",
       "last_obs": "2026-12-21T23:00:00Z",
-      "forecast_rows": 43247,
+      "forecast_rows": 43425,
       "obs_rows": 8520,
       "last_error": null
     }
@@ -166,32 +166,32 @@
       "provider": "idokep",
       "label": "Időkép",
       "products": 1,
-      "rows": 82777,
-      "last_issued": "2026-12-23T19:01:50Z",
+      "rows": 83122,
+      "last_issued": "2026-12-24T07:01:48Z",
       "last_error": null
     },
     {
       "provider": "met_norway",
       "label": "MET Norway",
       "products": 1,
-      "rows": 37625,
-      "last_issued": "2026-12-23T19:01:49Z",
+      "rows": 37775,
+      "last_issued": "2026-12-24T07:01:48Z",
       "last_error": null
     },
     {
       "provider": "methu",
       "label": "met.hu",
       "products": 1,
-      "rows": 25193,
-      "last_issued": "2026-12-23T19:01:51Z",
+      "rows": 25298,
+      "last_issued": "2026-12-24T07:01:49Z",
       "last_error": null
     },
     {
       "provider": "open_meteo",
       "label": "Open-Meteo",
       "products": 15,
-      "rows": 500166,
-      "last_issued": "2026-12-23T19:01:49Z",
+      "rows": 502230,
+      "last_issued": "2026-12-24T07:01:48Z",
       "last_error": null
     },
     {
@@ -204,6 +204,17 @@
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-24T07:00:02Z",
+      "finished_at": "2026-12-24T07:01:49Z",
+      "kind": "forecasts",
+      "slot": "morning",
+      "status": "ok",
+      "duration_s": 107,
+      "ok_n": 259,
+      "error_n": 0,
+      "error": null
+    },
     {
       "started_at": "2026-12-23T19:00:02Z",
       "finished_at": "2026-12-23T19:01:51Z",
@@ -630,17 +641,6 @@
       "status": "ok",
       "duration_s": 122,
       "ok_n": 258,
-      "error_n": 0,
-      "error": null
-    },
-    {
-      "started_at": "2026-12-10T19:00:01Z",
-      "finished_at": "2026-12-10T19:01:48Z",
-      "kind": "forecasts",
-      "slot": "evening",
-      "status": "ok",
-      "duration_s": 107,
-      "ok_n": 259,
       "error_n": 0,
       "error": null
     }

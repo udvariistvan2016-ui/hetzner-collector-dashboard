@@ -1,149 +1,104 @@
 {
   "schema_version": 1,
   "id": "bubi",
-  "updated_at": "2026-12-30T05:08:47Z",
+  "updated_at": "2026-12-30T07:08:52Z",
   "last_error": null,
   "disk": {
-    "project_mb": 11591.2,
-    "sqlite_mb": 9959.7,
-    "raw_mb": 1631.5
+    "project_mb": 11602.8,
+    "sqlite_mb": 9970.5,
+    "raw_mb": 1632.3
   },
   "jobs": {
     "station_1min": {
-      "last_ok_at": "2026-12-30T05:07:43Z",
+      "last_ok_at": "2026-12-30T07:07:48Z",
       "ok_last_24h": 1.0,
       "fail_last_24h": 0,
       "n_stations": 852
     },
     "vehicle_5min": {
-      "last_ok_at": "2026-12-30T05:08:43Z",
-      "ok_last_24h": 0.9965,
+      "last_ok_at": "2026-12-30T07:08:48Z",
+      "ok_last_24h": 0.9966,
       "fail_last_24h": 1,
       "n_stations": 852,
-      "n_vehicles": 28
+      "n_vehicles": 27
     }
   },
   "recent_polls": [
     {
       "job": "vehicle_5min",
-      "fetched_at": "2026-12-30T05:08:43Z",
+      "fetched_at": "2026-12-30T07:08:48Z",
       "ok": true,
       "n_stations": 852,
-      "n_vehicles": 28,
-      "duration_ms": 588,
+      "n_vehicles": 27,
+      "duration_ms": 582,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:07:43Z",
+      "fetched_at": "2026-12-30T07:07:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 142,
+      "duration_ms": 119,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:06:43Z",
+      "fetched_at": "2026-12-30T07:06:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 120,
+      "duration_ms": 104,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:05:43Z",
+      "fetched_at": "2026-12-30T07:05:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 103,
+      "duration_ms": 117,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:04:43Z",
+      "fetched_at": "2026-12-30T07:04:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 132,
+      "duration_ms": 108,
       "error": null
     },
     {
       "job": "vehicle_5min",
-      "fetched_at": "2026-12-30T05:03:43Z",
+      "fetched_at": "2026-12-30T07:03:48Z",
       "ok": true,
       "n_stations": 852,
-      "n_vehicles": 28,
-      "duration_ms": 609,
+      "n_vehicles": 27,
+      "duration_ms": 601,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:02:43Z",
+      "fetched_at": "2026-12-30T07:02:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 123,
+      "duration_ms": 104,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:01:43Z",
+      "fetched_at": "2026-12-30T07:01:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 109,
+      "duration_ms": 101,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T05:00:43Z",
-      "ok": true,
-      "n_stations": 852,
-      "n_vehicles": null,
-      "duration_ms": 106,
-      "error": null
-    },
-    {
-      "job": "station_1min",
-      "fetched_at": "2026-12-30T04:59:43Z",
-      "ok": true,
-      "n_stations": 852,
-      "n_vehicles": null,
-      "duration_ms": 107,
-      "error": null
-    },
-    {
-      "job": "vehicle_5min",
-      "fetched_at": "2026-12-30T04:58:43Z",
-      "ok": true,
-      "n_stations": 852,
-      "n_vehicles": 29,
-      "duration_ms": 619,
-      "error": null
-    },
-    {
-      "job": "station_1min",
-      "fetched_at": "2026-12-30T04:57:43Z",
-      "ok": true,
-      "n_stations": 852,
-      "n_vehicles": null,
-      "duration_ms": 106,
-      "error": null
-    },
-    {
-      "job": "station_1min",
-      "fetched_at": "2026-12-30T04:56:43Z",
-      "ok": true,
-      "n_stations": 852,
-      "n_vehicles": null,
-      "duration_ms": 113,
-      "error": null
-    },
-    {
-      "job": "station_1min",
-      "fetched_at": "2026-12-30T04:55:43Z",
+      "fetched_at": "2026-12-30T07:00:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
@@ -152,70 +107,79 @@
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:54:43Z",
+      "fetched_at": "2026-12-30T06:59:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 123,
+      "duration_ms": 109,
       "error": null
     },
     {
       "job": "vehicle_5min",
-      "fetched_at": "2026-12-30T04:53:43Z",
+      "fetched_at": "2026-12-30T06:58:48Z",
       "ok": true,
       "n_stations": 852,
-      "n_vehicles": 30,
-      "duration_ms": 571,
+      "n_vehicles": 26,
+      "duration_ms": 654,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:52:43Z",
+      "fetched_at": "2026-12-30T06:57:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 132,
+      "duration_ms": 102,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:51:43Z",
+      "fetched_at": "2026-12-30T06:56:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 127,
+      "duration_ms": 117,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:50:43Z",
+      "fetched_at": "2026-12-30T06:55:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 125,
+      "duration_ms": 107,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:49:43Z",
+      "fetched_at": "2026-12-30T06:54:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 111,
+      "duration_ms": 109,
       "error": null
     },
     {
       "job": "vehicle_5min",
-      "fetched_at": "2026-12-30T04:48:43Z",
+      "fetched_at": "2026-12-30T06:53:48Z",
       "ok": true,
       "n_stations": 852,
-      "n_vehicles": 30,
-      "duration_ms": 678,
+      "n_vehicles": 27,
+      "duration_ms": 556,
       "error": null
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:47:43Z",
+      "fetched_at": "2026-12-30T06:52:48Z",
+      "ok": true,
+      "n_stations": 852,
+      "n_vehicles": null,
+      "duration_ms": 117,
+      "error": null
+    },
+    {
+      "job": "station_1min",
+      "fetched_at": "2026-12-30T06:51:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
@@ -224,7 +188,34 @@
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:46:43Z",
+      "fetched_at": "2026-12-30T06:50:48Z",
+      "ok": true,
+      "n_stations": 852,
+      "n_vehicles": null,
+      "duration_ms": 108,
+      "error": null
+    },
+    {
+      "job": "station_1min",
+      "fetched_at": "2026-12-30T06:49:48Z",
+      "ok": true,
+      "n_stations": 852,
+      "n_vehicles": null,
+      "duration_ms": 122,
+      "error": null
+    },
+    {
+      "job": "vehicle_5min",
+      "fetched_at": "2026-12-30T06:48:48Z",
+      "ok": true,
+      "n_stations": 852,
+      "n_vehicles": 27,
+      "duration_ms": 578,
+      "error": null
+    },
+    {
+      "job": "station_1min",
+      "fetched_at": "2026-12-30T06:47:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
@@ -233,11 +224,20 @@
     },
     {
       "job": "station_1min",
-      "fetched_at": "2026-12-30T04:45:43Z",
+      "fetched_at": "2026-12-30T06:46:48Z",
       "ok": true,
       "n_stations": 852,
       "n_vehicles": null,
-      "duration_ms": 129,
+      "duration_ms": 104,
+      "error": null
+    },
+    {
+      "job": "station_1min",
+      "fetched_at": "2026-12-30T06:45:48Z",
+      "ok": true,
+      "n_stations": 852,
+      "n_vehicles": null,
+      "duration_ms": 123,
       "error": null
     }
   ]

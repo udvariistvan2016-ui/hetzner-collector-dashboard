@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:10:04Z",
+  "updated_at": "2027-01-01T17:10:04Z",
   "sampled_since": "2026-08-29T09:37:46Z",
   "capacity": {
     "cpu_cores": 2,
@@ -19,11 +19,11 @@
   "cpu_pct": {
     "source": "hetzner",
     "step_s": 432,
-    "last": 26.73,
+    "last": 29.32,
     "h24": {
       "min": 10.05,
       "max": 219.06,
-      "avg": 35.75
+      "avg": 34.98
     },
     "ever": {
       "min": 0.46,
@@ -34,11 +34,11 @@
   "mem_pct": {
     "source": "guest",
     "step_s": 15,
-    "last": 25.25,
+    "last": 25.14,
     "h24": {
       "min": 21.05,
       "max": 42.72,
-      "avg": 23.98
+      "avg": 24.03
     },
     "ever": {
       "min": 6.07,
@@ -47,7 +47,7 @@
     }
   },
   "net": {
-    "rx_mb_24h": 34295.2,
-    "tx_mb_24h": 903.4
+    "rx_mb_24h": 34354.2,
+    "tx_mb_24h": 904.9
   }
 }
